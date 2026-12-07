@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GamePix Tracking Test</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Isolated GamePix play-tracking debug page. Not part of production gameplay.">
+  <!--
+    Isolated debug page only.
+    - No site CSS / JS / ads / gtag
+    - No dependency on /topgames or /playgames
+    - Deploy by uploading this folder as-is
+  -->
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: #f4f1ec;
+      color: #1c1816;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      font-weight: 700;
+    }
+    .note {
+      margin: 0 0 20px;
+      max-width: 42rem;
+      font-size: 1rem;
+    }
+    .embed-wrap {
+      width: 100%;
+      min-height: 480px;
+      background: #fff;
+      border: 1px solid #d9d0c6;
+      padding: 12px;
+    }
+    .placeholder-hint {
+      margin: 0;
+      padding: 24px 12px;
+      color: #6b5e55;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.9rem;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>GamePix Tracking Test</h1>
+    <p class="note">
+      This page is only for testing GamePix play tracking with the original
+      dashboard embed code. It is independent of /topgames and the site’s
+      custom game integration.
+    </p>
+
+    <div class="embed-wrap" id="gamepix-embed-area">
+     <iframe style="height: 320px; width: 480px;" src="https://play.gamepix.com/prism-match-3d/embed?sid=E7IPO" width="480" height="320" frameborder="0" scrolling="no"></iframe>
+      <p class="placeholder-hint">[PASTE ORIGINAL GAMEPIX EMBED CODE HERE]
+Replace this placeholder block with the exact embed from the GamePix dashboard.</p>
+
+      <!-- ============================================================
+           PASTE ORIGINAL GAMEPIX EMBED CODE ABOVE THIS LINE
+           ============================================================ -->
+    </div>
+  </main>
+</body>
+</html>
